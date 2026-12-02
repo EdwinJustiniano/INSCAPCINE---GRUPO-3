@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: justify;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h2{
+    font-weight: bold;
+}
+
+
+
+header{
+    width: 100%;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+#navegacion{
+    background-color: rgb(137, 22, 19);
+    height: 70px;
+}
+
+.btn-icon{
+    background-color: white;
+}
+
+.navbar-nav{
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-link{
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    transition: color 0.5s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav-link:hover {
+    color: #d48a34 !important;
+}
+
+#navbarNav{
+    background-color: black;
+}
+
+.active{
+    background-color: rgb(110, 16, 12);
+    text-decoration: 3px underline #d48a34;
+}
+
+
+
+#logo img{
+    width: 100px;
+}
+
+
+#menu1 a{
+    text-decoration: none;
+    color: white;
+}
+
+#publicidad img{
+  width: 1100px;
+  border-radius: 10px;
+}
+
+#publicidad{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+#barra{
+    background-color: white;
+    padding: 0 20px;
+    position: sticky;
+    top:80px;
+    z-index: 1000;
+    left:0;
+    width: 100%;
+}
+
+h2{
+    font-size: 70px;
+    color: gray;
+}
+
+#menu2{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+#menu2 a{
+    text-decoration: none;
+    color: gray;
+    padding: 0 30px;
+}
+
+a{
+    font-family: negrita;
+}
+
+@font-face {
+    font-family: negrita;
+    src: url(letra/Black_Ops_One/BlackOpsOne-Regular.ttf);
+}
+
+.contenedoresmenu{
+    border-bottom: 3px solid gray;
+    padding-bottom: 21px;
+    padding-top: 21px;
+}
+
+#filaproductos{
+    display: flex;
+    justify-content: center;
+}
+
+#tiposcomida{
+    margin: 30px;
+}
+
+#tiposcomida h2{
+    margin: 15px;
+}
+
+.variado img{
+    width: 100%;
+    border-radius: 8px;
+}
+
+.variado {
+    width: 330px;
+    border: 1px solid #ddd; 
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    margin: 10px;
+    background-color: brown;
+}
+
+.variado h3{
+    padding-bottom: 10px;
+    color: white;
+}
+
+p{
+    color: grey;
+}
+
+span{
+    text-decoration: underline;
+}
+
+#menu1 a:hover{
+    background-color: aqua;
+}
+
+.contenedoresmenu:hover{
+    background-color: #930001;
+}
+
+.contenedoresmenu:active{
+    background-color: grey;
+    font-weight: bold;
+}
+
+.variado:hover{
+     transform: scale(1.05);
+      transition: transform 0.4s;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+footer{
+    background-color: rgb(137, 22, 19);
+    color: white;
+    display: grid;
+    grid-template-areas:
+        'afooter1 afooter2 afooter3 afooter4'
+    ;
+    grid-template-columns: auto auto auto auto;
+    padding: 20px 50px;
+}
+
+#footer_1{
+    grid-area: afooter1;
+}
+
+#footer_2{
+    grid-area: afooter2;
+}
+
+#footer_3{
+    grid-area: afooter3;
+}
+
+#footer_4{
+    grid-area: afooter4;
+}
+
+.menu2 p{
+    font-weight: bold;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;   
+}
+
+.menu2 li{
+    margin: 10px 0;
+    list-style: none;
+}
+
+.menu2 ul li a{
+    text-decoration: none;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@media (max-width:830px){
+    footer{
+        grid-template-areas:
+            'afooter1'
+            'afooter2'
+            'afooter3'
+            'afooter4'
+        ;
+        padding: 20px 50px;
+    }
+
+    .menu2{
+        transform: scale(0.9);
+        margin-top: 10px;
+    }
+
+}
+
