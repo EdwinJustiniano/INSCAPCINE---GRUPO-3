@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+header{
+    width: 100%;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+#navegacion{
+    background-color: rgb(137, 22, 19);
+    height: 70px;
+}
+
+.btn-icon{
+    background-color: white;
+}
+
+.navbar-nav{
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-link{
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    transition: color 0.5s ease;
+}
+
+.nav-link:hover {
+    color: #d48a34 !important;
+}
+
+#navbarNav{
+    background-color: black;
+}
+
+.active{
+    background-color: rgb(110, 16, 12);
+    text-decoration: 3px underline #d48a34;
+}
+
+
+
+#banner {
+    background-color: red;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+#banner img {
+    width: 90px;
+}
+
+.promocion {
+    background-color: white;
+    width: 85%;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.promocion img {
+    width: 45%;
+    height: 350px;
+    object-fit: contain;
+}
+
+.detalles {
+    flex: 1;
+}
+
+.detalles h1 {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.detalles p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.detalles h2 {
+    margin: 20px 0 10px;
+}
+
+.detalles ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.precio {
+    color: red;
+    font-size: 26px;
+}
+
+.condiciones {
+    color: darkgray;
+    font-size: 13px;
+}
+
+.comprar {
+    display: inline-block;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.comprar:hover {
+    background-color: brown;
+}
+
+.volver {
+    display: block;
+    color: red;
+    margin-top: 20px;
+    text-decoration: none;
+}
+
+footer{
+    background-color: rgb(137, 22, 19);
+    color: white;
+    display: grid;
+    grid-template-areas:
+        'afooter1 afooter2 afooter3 afooter4'
+    ;
+    grid-template-columns: auto auto auto auto;
+    padding: 20px 50px;
+}
+
+#footer_1{
+    grid-area: afooter1;
+}
+
+#footer_2{
+    grid-area: afooter2;
+}
+
+#footer_3{
+    grid-area: afooter3;
+}
+
+#footer_4{
+    grid-area: afooter4;
+}
+
+.menu2 p{
+    font-weight: bold;
+    color: white;
+}
+
+.menu2 li{
+    margin: 10px 0;
+    list-style: none;
+}
+
+.menu2 ul li a{
+    text-decoration: none;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@media (max-width:830px){
+    footer{
+        grid-template-areas:
+            'afooter1'
+            'afooter2'
+            'afooter3'
+            'afooter4'
+        ;
+        padding: 20px 50px;
+    }
+
+    .menu2{
+        transform: scale(0.9);
+        margin-top: 10px;
+    }
+
+}
+
+
+
+@media (max-width: 700px) {
+
+    .promocion {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .promocion img {
+        width: 100%;
+        height: 250px;
+    }
+
+    #banner {
+        padding: 15px;
+    }
+
+    #banner h2 {
+        font-size: 16px;
+    }
+}
