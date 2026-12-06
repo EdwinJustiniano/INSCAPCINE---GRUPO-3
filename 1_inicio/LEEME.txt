@@ -1,0 +1,17 @@
+PROYECTO DE CINE - PÁGINA DE INICIO
+
+Archivos:
+- index.html: estructura de la página.
+- style.css: diseño y colores.
+- js/code.js: buscador de películas y año automático.
+- imagenes/: imágenes utilizadas.
+
+Para abrir:
+1. Descomprime la carpeta.
+2. Abre la carpeta Cine_Inicio en Visual Studio Code.
+3. Abre index.html con Live Server o en tu navegador.
+4. Se necesita conexión a internet para cargar Bootstrap 5 y Bootstrap Icons desde CDN.
+
+La página incluye navegación responsive, carrusel Bootstrap, tarjetas de películas,
+buscador y pie de página. Los enlaces de las secciones son anclas de esta página
+y pueden conectarse a otras páginas cuando se desarrollen.
